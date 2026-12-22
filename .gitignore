@@ -1,0 +1,40 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (too large for git)
+models/
+*.safetensors
+*.bin
+*.ckpt
+*.pt
+*.gguf
+
+# Generated outputs
+outputs/
+*.png
+*.jpg
+*.mp4
+*.gif
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Config (may contain local paths)
+config.json
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
