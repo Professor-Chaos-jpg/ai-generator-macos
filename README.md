@@ -1,4 +1,4 @@
-# 🤖 AI Generator for macOS
+# 🤖 AI image generator for macOS
 
 A native macOS application for running local AI image and video generation models on Apple Silicon (M1/M2/M3/M4). Built with Python, Tkinter, and Hugging Face `diffusers` — optimized for MPS (Metal Performance Shaders) acceleration.
 
